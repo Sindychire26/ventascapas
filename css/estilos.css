@@ -1,0 +1,95 @@
+/* ---- RESETEO ---- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ---- CONTENEDOR ---- */
+body {
+    background: #eef1f7;
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+div {
+    width: 480px;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.15);
+}
+
+/* ---- TITULO ---- */
+h1 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+/* ---- FORMULARIOS ---- */
+form input[type="text"],
+form input[type="number"],
+form input[type="submit"],
+form input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 12px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+/* ---- BOTON ---- */
+form input[type="submit"] {
+    background: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form input[type="submit"]:hover {
+    background: #3a923e;
+}
+
+/* ---- TABLAS ---- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table th {
+    background: #4CAF50;
+    color: white;
+    padding: 10px;
+}
+
+table td {
+    border: 1px solid #ccc;
+    padding: 8px;
+}
+
+/* ---- BOTONES EN TABLA ---- */
+a {
+    text-decoration: none;
+    color: rgba(17, 1, 1, 0.748);
+    padding: 6px 10px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.boton-modificar {
+    background: #2196F3;
+}
+
+.boton-borrar {
+    background: #E53935;
+}
+
+a:hover {
+    opacity: 0.8;
+}

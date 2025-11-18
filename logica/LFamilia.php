@@ -30,5 +30,24 @@
             $ps->bindParam(':des', $familia->getDescripcion());
             $ps->execute();
         }
+
+        public function actualizar(Familia $familia){
+            $db = new DB();
+            $cn = $db->conectar();
+            $sql = "UPDATE familia SET nombre = :nom, descripcion = :des WHERE idFamilia = :id";
+            $ps = $cn->prepare($sql);
+            $ps->bindParam(':nom', $familia->getNombre());
+            $ps->bindParam(':des', $familia->getDescripcion());
+            $ps->bindParam(':id', $familia->getIdFamilia());
+            $ps->execute();
+    }
+        public function eliminar($id){
+            $db = new DB();
+            $cn = $db->conectar();
+            $sql = "DELETE FROM familia WHERE idFamilia = :id";
+            $ps = $cn->prepare($sql);
+            $ps->bindParam(':id', $id);
+            $ps->execute();
+    }
     }
 ?>

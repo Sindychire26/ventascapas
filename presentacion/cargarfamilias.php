@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/estilos.css">
     <title>Document</title>
 </head>
 <body>
@@ -37,7 +38,7 @@
                     <td><?=$fam->getDescripcion()?></td>
 
                     <td><a href="modificarfamilia.php">Modificar</a></td>
-                    <td><a href="borrarfamilia.php?idfam=<?=$f[0]?>">Borrar</a></td>
+                    <td><a href="borrarfamilia.php?idfam=<?= $fam->getIdFamilia() ?>">Borrar</a></td>
                 </tr>
                 <?php
                     }       

@@ -1,0 +1,15 @@
+<?php
+require_once '../logica/LFamilia.php';
+
+if(isset($_GET['idfam'])){
+    $id = $_GET['idfam'];
+
+    $log = new LFamilia();
+    $log->eliminar($id);
+    header("Location: cargarfamilias.php");
+    exit;
+} else {
+    echo "No se recibió ID";
+}
+?>
+
